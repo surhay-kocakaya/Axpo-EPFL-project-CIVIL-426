@@ -1,0 +1,27 @@
+# The challenge data and everything built from them: confidential, never in git
+data.zip
+release_students_*/
+processed/
+processed_data/
+dataloaders/
+*.parquet
+*.csv
+*.zip
+*.pt
+*.pth
+*.pkl
+*.npz
+*.npy
+
+# Exported figures and reports made from the data
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.html
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/

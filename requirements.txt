@@ -1,0 +1,11 @@
+# Python 3.12, the CIVIL-426 course environment
+numpy==2.3.2
+pandas==2.3.2
+pyarrow==21.0.0
+scikit-learn==1.7.1
+scipy==1.16.1
+matplotlib==3.10.5
+seaborn==0.13.2
+torch==2.4.1
+jinja2==3.1.6
+ipykernel==6.30.1
